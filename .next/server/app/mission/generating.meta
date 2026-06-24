@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/mission/layout,_N_T_/mission/generating/layout,_N_T_/mission/generating/page,_N_T_/mission/generating"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/mission/generating/__PAGE__",
+    "/mission/generating",
+    "/mission",
+    "/_index",
+    "/_head"
+  ]
+}
